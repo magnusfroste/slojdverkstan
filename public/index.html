@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Slöjdverkstan – välj rätt verktyg och material</title>
+<meta name="description" content="Vilket verktyg hör till uppgiften, vilket material passar, och vad är klokast för miljön? Slöjd åk 4–6 i femton uppgifter.">
+<meta property="og:title" content="Slöjdverkstan – välj rätt verktyg och material">
+<meta property="og:description" content="Hammare, fogsvans, ull och återbruk – slöjd åk 4–6 i tre nivåer.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://slojdverkstan.shipholm.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://slojdverkstan.shipholm.dev/">
+<meta name="skolappar:kotten" content="top-left">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-08">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--papper:#f7f2e6;--text:#2f2a24;--accent:#8a5a2b;--mork:#5d3a1a;--ljus:#e3cfb4;--stjarna:#e8b53a;--fel:#c0392b;--kort:#fffdf7;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hud" id="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva" role="status">Nivå 1</span>
+    <span class="hud-upg" id="hudupg" role="status">1/5</span>
+    <span class="hud-stjarnor" id="hudstjarnor" role="status">0 ★</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+  </div>
+</header>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad">Vilket verktyg tar du?</p>
+
+  <div class="scen" id="scen" role="img" aria-label="Bild till frågan"></div>
+
+  <div class="svar" id="svar" role="group" aria-label="Svarskort"></div>
+
+  <p class="forklaring" id="forklaring" role="status" hidden></p>
+
+  <div class="nastarad" id="nastarad">
+    <button class="nasta" id="nasta" hidden aria-label="Nästa uppgift">Nästa</button>
+  </div>
+</main>
+
+<div id="startskarm" class="skarm">
+  <div class="start-lada">
+    <h1>Slöjdverkstan</h1>
+    <p class="underrubrik">Bänken är full av brädor, tyg och metall. Välj verktyget som hör till uppgiften – och materialet som håller.</p>
+    <button class="play" aria-label="Börja spela">Börja</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p>Slöjdverkstan tränar slöjdens material, verktyg och hållbarhet. Nivå 1: verktyget – hammare, fogsvans, tygsax, synål och skruvmejsel, och hur de används säkert. Nivå 2: materialet – trä, ull, bomull, metall och linne, och varför deras egenskaper passar olika saker. Nivå 3: säkert och hållbart – bomullens vatten, teakens regnskog, aluminiumets återvinning, att laga i stället för att köpa nytt, och var handen ska vara när man sågar.</p>
+      <p><strong>Slöjd åk 4–6.</strong> Det som tränas är att välja verktyg och material med förståelse för egenskaper, säkerhet och resurshushållning – inte att utföra hantverket själv.</p>
+      <p class="lgr22">Kursplan, slöjd åk 4–6: ”Metall, textil, trä och andra material. Materialens egenskaper, användningsområden och kombinationsmöjligheter med varandra.”</p>
+      <p class="lgr22">Kursplan, slöjd åk 4–6: ”Verktyg, redskap och maskiner, hur de benämns och hur de används på ett säkert och ändamålsenligt sätt.”</p>
+      <p class="lgr22">Kursplan, slöjd åk 4–6: ”Resurshushållning genom återbruk av material.”</p>
+      <p>Alla bilder är ritade i kod. 15 uppgifter i tre nivåer. Ett fel kostar ingen stjärna; efter två fel pulserar rätt svar. Röst: OmniVoice · CC BY-NC. Inga uppgifter om barn sparas.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-08</p>
+    </details>
+  </div>
+</div>
+
+<div id="nivaklar" class="skarm" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="underrubrik" id="niva-stjarnor">5 uppgifter gjorda · 5 stjärnor</p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</div>
+
+<div id="slutskarm" class="skarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="underrubrik" id="slut-rad">Du vet vad som håller och vad som håller länge.</p>
+    <p class="slutstjarnor" id="slut-stjarnor">★ 15 av 15</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
